@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Koatadoe Privacy Policy</title>
+<style>
+:root { color-scheme: light dark; --bg: #F7F2E8; --ink: #2A2118; --dim: #6B5F52; --accent: #064C39; --line: rgba(42,33,24,.14); }
+@media (prefers-color-scheme: dark) { :root { --bg: #0F1A16; --ink: #F1EEE6; --dim: #A9B3AC; --accent: #91F5C6; --line: rgba(241,238,230,.16); } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif; }
+main { max-width: 720px; margin: 0 auto; padding: 40px 20px 72px; }
+h1 { font-size: 30px; line-height: 1.2; margin: 0 0 12px; }
+h2 { font-size: 20px; margin: 36px 0 8px; color: var(--accent); }
+p, ul { margin: 0 0 14px; }
+ul { padding-left: 22px; }
+li { margin-bottom: 6px; }
+a { color: var(--accent); }
+.table { overflow-x: auto; margin: 0 0 14px; }
+table { border-collapse: collapse; width: 100%; font-size: 15px; }
+th, td { text-align: left; vertical-align: top; padding: 10px 12px 10px 0; border-bottom: 1px solid var(--line); }
+th { color: var(--dim); font-weight: 600; white-space: nowrap; }
+</style>
+</head>
+<body>
+<main>
+<h1>Koatadoe Privacy Policy</h1>
+<p><strong>Effective date:</strong> 22 December 2026<br>
+<strong>Contact:</strong> <a href="mailto:mahmoud@moudlabs.com">mahmoud@moudlabs.com</a></p>
+<p>Koatadoe is an assistant app for iPhone and iPad. This policy says what information the app
+handles, where it goes, and what you can do about it.</p>
+<h2>The short version</h2>
+<ul><li>Koatadoe has no account system of its own, no advertising and no analytics or tracking.</li><li>Your chats, memories, books, Echoes and settings are kept on your device. They are in your iCloud only if you turn iCloud Sync on.</li><li>To answer you, the app sends your request to the AI services you allow, on your own API keys.</li><li>We, the makers of Koatadoe, receive your messages only if you use the free trial, and then only to pass them on; we do not keep them.</li></ul>
+<h2>What stays on your device</h2>
+<p>Chats and call transcripts, memos, memories, Echoes, books and chapters, songs, videos, browser
+history and website sign-ins in Koatadoe's browser, real-estate reports and client records, and
+your settings. API keys and tokens are kept in the device Keychain.</p>
+<p>Deleting a chat removes it and its attachments from the device. Memos of calls and their
+transcripts are kept until you clear them in Settings › Memory.</p>
+<h2>What is sent to others, and when</h2>
+<p>Koatadoe sends information only to do what you asked. You choose who it may work with in
+Settings › AI Data Sharing.</p>
+<div class="table"><table><thead><tr><th>Who</th><th>What is sent</th><th>When</th></tr></thead><tbody>
+<tr><td><strong>Venice</strong> (venice.ai)</td><td>Your messages and their context: relevant memories, memos, attached files and pictures, screenshots and text of pages in Koatadoe's browser, results from connected tools, story and book text, real-estate report details, video requests</td><td>Whenever Koatadoe thinks, writes, browses or renders, on your own Venice key</td></tr>
+<tr><td><strong>OpenAI</strong></td><td>Call audio, the call's context, and live camera or in-app screen video only while you are sharing it</td><td>During a voice call, on your own OpenAI key</td></tr>
+<tr><td><strong>Flexmls</strong></td><td>Your Flexmls sign-in (on Flexmls's own page) and the searches and listing requests you make</td><td>Only if you connect Flexmls</td></tr>
+<tr><td><strong>GitHub</strong></td><td>Requests to the repositories you attach, with your token</td><td>Only if you save a GitHub token</td></tr>
+<tr><td><strong>Servers you connect</strong> (MCP)</td><td>What a tool call to that server needs, and your token or sign-in for it</td><td>Only for servers you add in Settings</td></tr>
+<tr><td><strong>Websites</strong></td><td>Whatever a website normally receives from a browser</td><td>When Koatadoe's browser, or you in it, visits them</td></tr>
+<tr><td><strong>Apple iCloud</strong></td><td>Chats, memories, Echoes and real-estate records, in your own private iCloud database</td><td>Only if you turn iCloud Sync on</td></tr>
+</tbody></table></div>
+<p>Each of these services handles what it receives under its own privacy policy. Koatadoe never
+types into password fields, and what is in payment and one-time-code fields is not sent to the AI.</p>
+<h2>The free trial</h2>
+<p>The free trial lets you send a small number of messages without a key of your own. Those
+messages go through our server (a Cloudflare Worker) to Venice, and the reply comes back the
+same way. Our server:</p>
+<ul><li>does not store your messages or the replies;</li><li>checks with Apple that the request comes from a real copy of the app (App Attest), and keeps that check's public key;</li><li>keeps a one-way code derived from Apple's record of your copy of the app, so a trial cannot be started over, with a count of the messages used. The code cannot be turned back into an Apple identifier;</li><li>keeps the cost of each request, to stay within a monthly budget.</li></ul>
+<h2>Your age</h2>
+<p>During setup the app asks Apple's Declared Age Range service whether you are 18 or older. Apple
+shares a range, not your birth date. The app keeps only "18 or older, or not", on your device,
+and uses it to decide which content limits apply. Mature fiction starts off. Only a device
+confirmed adult is offered the switch that turns it on, in Settings.</p>
+<h2>Permissions</h2>
+<ul><li><strong>Microphone:</strong> for voice calls.</li><li><strong>Camera:</strong> to take a picture for a chat, or to show Koa something during a call, when you choose to.</li><li><strong>Photos (add only):</strong> when you tap Save to Photos.</li><li><strong>Location (while using):</strong> to find listings near you.</li><li><strong>Face ID or Touch ID:</strong> to unlock the app, only if you turn on App Lock. The check is done by your device; the app learns only whether it passed.</li><li><strong>Notifications:</strong> to tell you about saved searches, watched homes and finished tasks.</li></ul>
+<p>You can change any of these in the iOS Settings app.</p>
+<h2>Reports</h2>
+<p>If you report something Koatadoe wrote, the report hides it and is kept on your device. It is
+not sent to us.</p>
+<h2>Children</h2>
+<p>Koatadoe is not directed at children under 13, and we do not knowingly collect information from
+them.</p>
+<h2>Your choices</h2>
+<ul><li>Turn sharing with Venice or OpenAI off in Settings › AI Data Sharing.</li><li>Remove any key, token or connected server in Settings.</li><li>Delete chats, memories, memos, Echoes and browser data in Settings.</li><li>Turn iCloud Sync off; deleting the app removes what it kept on the device.</li></ul>
+<h2>Changes</h2>
+<p>If this policy changes, the new version will be published at this address with a new effective
+date.</p>
+</main>
+</body>
+</html>
